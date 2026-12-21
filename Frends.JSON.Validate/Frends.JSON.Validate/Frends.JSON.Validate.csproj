@@ -1,8 +1,8 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
 	<TargetFrameworks>net8.0</TargetFrameworks>
-	<Version>2.1.0</Version>
+	<Version>2.2.0</Version>
 	<Authors>Frends</Authors>
 	<Copyright>Frends</Copyright>
 	<Company>Frends</Company>
@@ -20,7 +20,11 @@
 		  <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
 	  </None>
   </ItemGroup>
-	
+
+  <ItemGroup>
+	<Content Include="migration.json" PackagePath="/" Pack="true" />
+  </ItemGroup>
+
   <ItemGroup>
 	<PackageReference Include="Frends.Newtonsoft.SchemaActivation" Version="1.0.0" />
     <PackageReference Include="Newtonsoft.Json.Schema" Version="3.0.15" />

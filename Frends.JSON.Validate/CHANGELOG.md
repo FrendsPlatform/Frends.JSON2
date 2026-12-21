@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.2.0] - 2026-12-21
+### Important
+- This package adds migration file (migration.json) for automatic migration of parameters from the previous major version to 2.0.0. At the time of writing, this Frends feature is not available and will be added in a future Frends release.
+
 ## [2.1.0] - 2026-10-15
 ### Changed
 - Added missing examples to the documentation of the result's error properties.
