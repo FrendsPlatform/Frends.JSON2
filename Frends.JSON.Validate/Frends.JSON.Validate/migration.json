@@ -1,0 +1,18 @@
+[
+  {
+    "Task": "Frends.JSON.Validate",
+    "Migrations": [
+      {
+        "Version": "2.0.0",
+        "Description": "Rename the ThrowOnInvalidJson option to FailOnInvalidJson.",
+        "Migration": [
+          {
+            "Type": "Copy",
+            "Source": "Options.ThrowOnInvalidJson",
+            "Target": "Options.FailOnInvalidJson"
+          }
+        ]
+      }
+    ]
+  }
+]
